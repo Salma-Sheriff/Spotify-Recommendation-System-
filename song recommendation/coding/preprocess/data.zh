@@ -1,0 +1,12 @@
+#!/bin/zsh
+
+
+file="output.csv"
+
+
+
+# tr -d '[]' < $file > tracks.csv
+#     song_row = df[df['track'] == song_name].iloc[0]
+    #  Prepare vectors
+    #target_vector = song_row[numeric_features].values.reshape(1, -1)
+    #candidate_vectors = candidates[numeric_features].values
